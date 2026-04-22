@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Page vitrine principale -->
+  <url>
+    <loc>https://votresite.com/</loc>
+    <lastmod>2025-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Amazon France -->
+  <url><loc>https://www.amazon.fr/dp/B0GVY242Y4</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.amazon.fr/dp/B0GVY1QYYJ</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.amazon.fr/dp/B0GVY11311</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.amazon.fr/dp/B0GW3RLFS9</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.amazon.fr/dp/B0GVXVRBBQ</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.amazon.fr/dp/B0GW3BDX5P</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.amazon.fr/dp/B0GVY2SC2P</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.amazon.fr/dp/B0GVY5H6FX</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.amazon.fr/dp/B0GWCRM9GT</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.amazon.fr/dp/B0GWDFHZDD</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.amazon.fr/dp/B0GW83RMHL</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.amazon.fr/dp/B0GW895FFT</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+
+  <!-- Amazon Allemagne -->
+  <url><loc>https://www.amazon.de/dp/B0GWZNX9GY</loc><lastmod>2025-04-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.amazon.de/dp/B0GXYTFVTK</loc><lastmod>2025-04-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.amazon.de/dp/B0GXYX9JD2</loc><lastmod>2025-04-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.amazon.de/dp/B0GXZ523J5</loc><lastmod>2025-04-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.amazon.de/dp/B0GXYS3CKQ</loc><lastmod>2025-04-22</lastmod><priority>0.8</priority></url>
+
+  <!-- Amazon US -->
+  <url><loc>https://www.amazon.com/dp/B0GWQKJ1SF</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.amazon.com/dp/B0GX979JJ8</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.amazon.com/dp/B0GX9BMC8N</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.amazon.com/dp/B0GX93TJYX</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.amazon.com/dp/B0GX9DHRVB</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.amazon.com/dp/B0GX96K1W5</loc><lastmod>2025-04-22</lastmod><priority>0.9</priority></url>
+
+  <!-- Amazon Italie -->
+  <url><loc>https://www.amazon.it/dp/B0GX9SKWQ8</loc><lastmod>2025-04-22</lastmod><priority>0.8</priority></url>
+
+  <!-- Amazon Pays-Bas -->
+  <url><loc>https://www.amazon.nl/dp/B0GX9RZCQY</loc><lastmod>2025-04-22</lastmod><priority>0.8</priority></url>
+
+  <!-- Amazon Suède -->
+  <url><loc>https://www.amazon.se/dp/B0GX9TFBL5</loc><lastmod>2025-04-22</lastmod><priority>0.8</priority></url>
+
+  <!-- Amazon Pologne -->
+  <url><loc>https://www.amazon.pl/dp/B0GX1DTNT2</loc><lastmod>2025-04-22</lastmod><priority>0.8</priority></url>
+
+  <!-- Amazon Espagne -->
+  <url><loc>https://www.amazon.es/dp/B0GWWHJXT1</loc><lastmod>2025-04-22</lastmod><priority>0.8</priority></url>
+
+</urlset>
